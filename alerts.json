@@ -1,0 +1,23 @@
+[
+  {
+    "time": "2026-11-22 10:00:05",
+    "ip": "192.168.1.200",
+    "user": "admin;alice;guest;root;test",
+    "count": 6,
+    "rule": "brute-force"
+  },
+  {
+    "time": "2026-11-22 10:00:05",
+    "ip": "192.168.1.200",
+    "user": "admin;alice;guest;root;test",
+    "count": 5,
+    "rule": "password-spraying"
+  },
+  {
+    "time": "2026-11-22 10:20:00",
+    "ip": "192.168.1.180",
+    "user": "alice;bob;carol;dave;eve;frank",
+    "count": 6,
+    "rule": "password-spraying"
+  }
+]

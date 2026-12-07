@@ -1,0 +1,4 @@
+time,ip,user,count,rule
+2026-11-22 10:00:05,192.168.1.200,admin;alice;guest;root;test,6,brute-force
+2026-11-22 10:00:05,192.168.1.200,admin;alice;guest;root;test,5,password-spraying
+2026-11-22 10:20:00,192.168.1.180,alice;bob;carol;dave;eve;frank,6,password-spraying
